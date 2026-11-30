@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-ivory font-sans text-ink antialiased; overflow-x: hidden; }
+  h1, h2, h3, h4 { @apply font-display text-ink; text-wrap: balance; }
+  /* Devanagari needs more vertical room than Latin text */
+  html[lang='mr'] body, html[lang='hi'] body { line-height: 1.75; }
+  html[lang='mr'] h1, html[lang='mr'] h2, html[lang='mr'] h3,
+  html[lang='hi'] h1, html[lang='hi'] h2, html[lang='hi'] h3 { line-height: 1.35; letter-spacing: 0; }
+  :focus-visible { outline: 2px solid #773F4B; outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: #EBD5D6; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12; }
+  .section { @apply py-16 sm:py-24; }
+  .card { @apply rounded-3xl border border-burgundy/10 bg-white shadow-soft; }
+  .field-input { @apply w-full rounded-xl border border-burgundy/20 bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 transition focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/20 disabled:bg-cream/60; }
+  .field-error { @apply border-red-400 focus:border-red-500 focus:ring-red-200; }
+}

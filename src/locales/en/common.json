@@ -1,0 +1,164 @@
+{
+  "meta": { "sample": "Sample content. To be replaced with Gayatri's own words." },
+  "common": {
+    "bookSession": "Book a Session",
+    "exploreServices": "Explore Services",
+    "learnMore": "Learn more about Gayatri",
+    "bookNow": "Book now",
+    "minutes": "{{count}} min",
+    "back": "Back",
+    "continue": "Continue",
+    "online": "Online",
+    "offline": "Offline",
+    "optional": "Optional",
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "nav": { "home": "Home", "about": "About", "services": "Services", "contact": "Contact", "faq": "FAQ", "menu": "Main navigation" },
+  "lang": {
+    "title": "Welcome",
+    "subtitle": "Please choose the language you are most comfortable with. You can change it at any time.",
+    "hint": "Your choice is saved on this device."
+  },
+  "hero": {
+    "title": "Every Relationship Deserves Understanding.",
+    "text": "Helping individuals and couples build healthier connections, communicate better and create meaningful relationships.",
+    "note": "Conversations in English, Marathi and Hindi",
+    "quote": "Listening is where change begins.",
+    "imageAlt": "Two people sharing a calm, honest conversation"
+  },
+  "intro": {
+    "title": "Meet Gayatri",
+    "role": "Relationship Coach",
+    "text": "Gayatri works with individuals and couples who want to understand each other better. Her sessions are unhurried, private and practical, and they happen in the language you think and feel in.",
+    "text2": "This is a placeholder introduction. Gayatri's own story, training and approach will appear here once she shares them.",
+    "imageAlt": "Portrait placeholder of Gayatri"
+  },
+  "services": {
+    "title": "Ways we can work together",
+    "text": "Choose the kind of support that fits where you are right now. Not sure? Begin with a short consultation.",
+    "pageTitle": "Services",
+    "pageText": "Every session is private, paced to you and held in your preferred language. Prices shown are sample prices.",
+    "samplePrice": "Sample price",
+    "perSession": "per session",
+    "items": {
+      "individual": { "title": "Individual Relationship Coaching", "description": "One-to-one sessions to understand your patterns, build confidence and communicate with clarity." },
+      "couples": { "title": "Couples Relationship Coaching", "description": "A guided space for partners to listen to each other, resolve recurring conflicts and reconnect." },
+      "marriage": { "title": "Marriage Guidance", "description": "Practical support for married couples navigating family expectations, change and everyday friction." },
+      "premarital": { "title": "Pre-marital Guidance", "description": "Talk through expectations, values and communication before you take the next step together." },
+      "consultation": { "title": "Personal Consultation", "description": "A short first conversation to share your situation and decide which kind of support fits you." }
+    }
+  },
+  "how": {
+    "title": "How it works",
+    "text": "Booking takes a few minutes. You are never charged before Gayatri has reviewed your request.",
+    "steps": [
+      { "title": "Choose your session", "text": "Pick the service and whether you prefer to meet online or in person." },
+      { "title": "Select your preferred time", "text": "See open dates and times, then send your request." },
+      { "title": "Connect with Gayatri", "text": "She reviews your request personally and writes to you with the next steps." },
+      { "title": "Begin your journey", "text": "Meet for your first session and take the first step towards clarity." }
+    ]
+  },
+  "why": {
+    "title": "Why people choose Gayatri",
+    "text": "A calm, respectful space where you are heard first.",
+    "items": [
+      { "title": "Personalised guidance", "text": "No fixed scripts. Each session responds to your situation and your pace." },
+      { "title": "Confidential conversations", "text": "What you share stays between you and Gayatri." },
+      { "title": "A supportive environment", "text": "Honest conversations without judgement, in the language you are comfortable in." },
+      { "title": "Practical relationship guidance", "text": "Simple tools you can use at home the same week." }
+    ]
+  },
+  "testimonials": {
+    "title": "Kind words, soon",
+    "text": "Real client reviews will appear here after Gayatri begins sessions. The notes below are samples that show the layout.",
+    "badge": "Sample, not a real review",
+    "items": [
+      { "quote": "Sample text: I finally felt heard, and we began talking to each other differently.", "name": "Sample client A", "context": "Couples coaching" },
+      { "quote": "Sample text: The sessions gave me words for things I could never explain.", "name": "Sample client B", "context": "Individual coaching" },
+      { "quote": "Sample text: Practical, kind and never judgemental.", "name": "Sample client C", "context": "Pre-marital guidance" }
+    ]
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "text": "If you do not see your question here, write to us from the contact page.",
+    "items": [
+      { "q": "How does a session work?", "a": "You talk, Gayatri listens and asks questions, and together you identify what to work on. You leave each session with one or two simple things to try before the next." },
+      { "q": "Are online sessions available?", "a": "Yes. Online sessions are held over a video call. After your request is approved you will receive the meeting details." },
+      { "q": "Are offline sessions available?", "a": "Yes. In-person sessions can be booked as well. The exact address is shared once your booking is approved." },
+      { "q": "How long is a session?", "a": "It depends on the service: from 30 minutes for a consultation to 90 minutes for couples coaching. The duration is shown on every service." },
+      { "q": "How can I book an appointment?", "a": "Use the Book a Session page, choose a service, date and time, and send your request. Gayatri reviews every request personally." },
+      { "q": "Can I reschedule my session?", "a": "Yes. Write to us at least 24 hours before your session and we will help you find another time." }
+    ]
+  },
+  "cta": { "title": "Take the First Step Towards Better Relationships.", "text": "One short conversation can change how you see the next one.", "button": "Book Your Session" },
+  "footer": {
+    "about": "Warm, practical relationship coaching for individuals and couples, in English, Marathi and Hindi.",
+    "explore": "Explore",
+    "services": "Services",
+    "contact": "Contact",
+    "follow": "Follow",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "rights": "All rights reserved.",
+    "sampleNote": "Contact details are placeholders.",
+    "adminLink": "Admin demo"
+  },
+  "about": {
+    "title": "About Gayatri",
+    "subtitle": "A relationship coach who believes that understanding comes before advice.",
+    "storyTitle": "Her story",
+    "story": ["This page uses placeholder text. Gayatri's real biography, background and qualifications have not been provided yet and will be added here.", "In her sessions, Gayatri creates room for honest conversation. She helps people notice patterns, name what they need and practise saying it kindly."],
+    "approachTitle": "Her approach",
+    "values": [
+      { "title": "Listen first", "text": "Every session starts with your story, not a framework." },
+      { "title": "Keep it practical", "text": "Small, repeatable steps that fit into real life." },
+      { "title": "Respect your context", "text": "Family, culture and language shape relationships. Sessions honour all three." }
+    ],
+    "cta": "Ready when you are",
+    "imageAlt": "Placeholder photograph for the About page"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "text": "Questions before you book? Send a message and Gayatri's team will reply within two working days.",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Mobile number",
+    "subject": "Subject",
+    "message": "Your message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "sent": "Thank you. Your message has been recorded (demo only, nothing was sent).",
+    "detailsTitle": "Contact details",
+    "placeholderNote": "These are placeholder details.",
+    "hours": "Hours",
+    "errors": { "name": "Please enter your name (at least 2 characters).", "email": "Please enter a valid email address.", "phone": "Enter a 10-digit mobile number, for example 9876543210.", "subject": "Please add a short subject.", "message": "Please write a message of at least 10 characters." }
+  },
+  "booking": {
+    "title": "Book a session",
+    "subtitle": "Send a request in a few steps. Gayatri will review it before any payment is asked for.",
+    "stepLabel": "Step {{current}} of {{total}}",
+    "steps": { "service": "Service", "type": "Session type", "date": "Date", "time": "Time", "details": "Your details", "summary": "Summary", "payment": "Payment", "done": "Done" },
+    "service": { "title": "Choose a service", "text": "Select what you would like support with." },
+    "type": { "title": "How would you like to meet?", "text": "You can choose online or in person.", "online": "Online session", "onlineText": "A private video call from wherever you are.", "offline": "Offline session", "offlineText": "Meet in person. The address is shared after approval." },
+    "date": { "title": "Pick a date", "text": "Greyed-out dates are unavailable.", "noDates": "No open dates this month. Try the next month." },
+    "time": { "title": "Pick a time", "text": "Times for {{date}}", "booked": "Booked", "none": "No times are open on this date. Please pick another date.", "pickDate": "Pick a date first." },
+    "details": {
+      "title": "Your details", "text": "Gayatri will use these to reach you.", "name": "Full name", "email": "Email address", "phone": "Mobile number", "language": "Preferred language", "message": "Message", "messageHint": "Anything you would like Gayatri to know before the session.",
+      "errors": { "name": "Please enter your full name (at least 2 characters).", "email": "Please enter a valid email address.", "phone": "Enter a 10-digit mobile number, for example 9876543210.", "language": "Please choose a language.", "message": "Please keep your message under 500 characters." }
+    },
+    "summary": { "title": "Review your request", "service": "Service", "type": "Session type", "date": "Date", "time": "Time", "duration": "Duration", "customer": "Your details", "total": "Total", "edit": "Change" },
+    "payment": {
+      "title": "Payment preview", "text": "These options only show how payment will look later.",
+      "notice": "No payment is taken now. Gayatri reviews every request first. If she approves it, you will be asked to pay and will receive the details.",
+      "methods": "Payment methods", "submit": "Submit booking request", "submitting": "Sending request...",
+      "slotTaken": "Sorry, that time was just taken. Please choose another time."
+    },
+    "success": {
+      "title": "Request received", "text": "Thank you, {{name}}. Gayatri will review your request and contact you with the next steps.", "reference": "Booking reference", "status": "Status", "awaiting": "Awaiting approval",
+      "next": "What happens next", "nextText": "You will hear from Gayatri by email or phone. Payment is requested only after she approves the booking.", "again": "Book another session", "home": "Back to home", "demo": "Demo only: nothing was sent to a server."
+    }
+  }
+}
