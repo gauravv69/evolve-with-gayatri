@@ -10,7 +10,7 @@ export const isLang = (v: string | null): v is Lang => v === 'en' || v === 'mr' 
 
 export function getStoredLang(): Lang | null {
   try {
-    const v = localStorage.getItem(LANG_STORAGE_KEY);
+    const v = sessionStorage.getItem(LANG_STORAGE_KEY);
     return isLang(v) ? v : null;
   } catch {
     return null;
@@ -18,7 +18,7 @@ export function getStoredLang(): Lang | null {
 }
 
 export function setLanguage(lang: Lang): void {
-  try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch { /* storage unavailable */ }
+  try { sessionStorage.setItem(LANG_STORAGE_KEY, lang); } catch { /* storage unavailable */ }
   void i18n.changeLanguage(lang);
 }
 
