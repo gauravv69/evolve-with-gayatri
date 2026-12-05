@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { SITE } from '@/config/site';
 
-export function LogoMark({ size = 32, light = false }: { size?: number; light?: boolean }) {
+export function LogoMark({ size = 44, light = false }: { size?: number; light?: boolean }) {
   return (
     <img
       src={light ? '/evg_logo02.svg' : '/evg_logo.svg'}

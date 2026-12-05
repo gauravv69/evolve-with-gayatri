@@ -21,9 +21,12 @@ export default function LanguagePage() {
   return (
     <div className="grid min-h-screen lg:grid-cols-[1.05fr_0.95fr]">
       <section className="flex flex-col justify-center px-6 py-12 sm:px-12 lg:px-20">
-        <div className="flex items-center gap-3">
-          <LogoMark size={36} />
-          <span className="font-display text-3xl font-semibold text-burgundy">{SITE.brand}</span>
+        <div className="flex items-center gap-4">
+          <LogoMark size={130} />
+          <div className="mt-3 flex flex-col leading-none">
+            <span className="font-display text-2xl font-semibold text-burgundy">{SITE.brand}</span>
+            <span className="mt-1 text-xs tracking-wide text-muted">{SITE.tagline}</span>
+          </div>
         </div>
         <h1 className="mt-10 text-4xl leading-tight sm:text-5xl">{t('lang.title')}</h1>
         <p className="mt-4 max-w-md text-lg text-muted">{t('lang.subtitle')}</p>

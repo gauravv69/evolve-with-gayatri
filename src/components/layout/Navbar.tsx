@@ -44,14 +44,14 @@ export function Navbar() {
         </nav>
         <div className="hidden items-center gap-4 lg:flex">
           <div className="flex items-center gap-1.5 border-r border-burgundy/15 pr-3 text-burgundy">
-            <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
-              <Instagram size={17} />
+            <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full p-2 transition-colors hover:bg-burgundy/10">
+              <Instagram size={20} />
             </a>
-            <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
-              <Facebook size={17} />
+            <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full p-2 transition-colors hover:bg-burgundy/10">
+              <Facebook size={20} />
             </a>
-            <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
-              <Youtube size={17} />
+            <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full p-2 transition-colors hover:bg-burgundy/10">
+              <Youtube size={20} />
             </a>
           </div>
           <LanguageSwitcher />
@@ -71,14 +71,14 @@ export function Navbar() {
               <NavLink to="/faq" className={({ isActive }) => cn('rounded-xl px-3 py-3 text-lg', isActive ? 'bg-burgundy/5 text-burgundy' : 'text-ink')}>{t('nav.faq')}</NavLink>
               <div className="mt-3 flex flex-col gap-3">
                 <div className="flex items-center gap-3 pt-2 text-burgundy">
-                  <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
-                    <Instagram size={18} />
+                  <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full border border-burgundy/20 p-2.5 hover:bg-burgundy/10">
+                    <Instagram size={20} />
                   </a>
-                  <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
-                    <Facebook size={18} />
+                  <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full border border-burgundy/20 p-2.5 hover:bg-burgundy/10">
+                    <Facebook size={20} />
                   </a>
-                  <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
-                    <Youtube size={18} />
+                  <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full border border-burgundy/20 p-2.5 hover:bg-burgundy/10">
+                    <Youtube size={20} />
                   </a>
                 </div>
                 <LanguageSwitcher className="self-start" />

@@ -27,9 +27,9 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label as string}
-                  className="rounded-full border border-ivory/25 p-2 transition-colors hover:border-ivory hover:bg-white/10"
+                  className="rounded-full border border-ivory/25 p-2.5 transition-colors hover:border-ivory hover:bg-white/10"
                 >
-                  <I size={18} />
+                  <I size={20} />
                 </a>
               );
             })}
