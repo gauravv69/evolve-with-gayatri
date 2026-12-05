@@ -2,10 +2,11 @@ import { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Instagram, Facebook, Youtube } from 'lucide-react';
 import { Logo } from '@/components/common/Logo';
 import { ButtonLink } from '@/components/ui/Button';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { SITE } from '@/config/site';
 import { cn } from '@/lib/utils/cn';
 
 const links = [
@@ -42,6 +43,17 @@ export function Navbar() {
           {links.map((l) => <NavLink key={l.to} to={l.to} end={l.end} className={linkClass}>{t(l.key)}</NavLink>)}
         </nav>
         <div className="hidden items-center gap-4 lg:flex">
+          <div className="flex items-center gap-1.5 border-r border-burgundy/15 pr-3 text-burgundy">
+            <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
+              <Instagram size={17} />
+            </a>
+            <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
+              <Facebook size={17} />
+            </a>
+            <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full p-1.5 transition-colors hover:bg-burgundy/10">
+              <Youtube size={17} />
+            </a>
+          </div>
           <LanguageSwitcher />
           <ButtonLink to="/book" size="sm">{t('common.bookSession')}</ButtonLink>
         </div>
@@ -58,6 +70,17 @@ export function Navbar() {
               ))}
               <NavLink to="/faq" className={({ isActive }) => cn('rounded-xl px-3 py-3 text-lg', isActive ? 'bg-burgundy/5 text-burgundy' : 'text-ink')}>{t('nav.faq')}</NavLink>
               <div className="mt-3 flex flex-col gap-3">
+                <div className="flex items-center gap-3 pt-2 text-burgundy">
+                  <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
+                    <Instagram size={18} />
+                  </a>
+                  <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
+                    <Facebook size={18} />
+                  </a>
+                  <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="rounded-full border border-burgundy/20 p-2 hover:bg-burgundy/10">
+                    <Youtube size={18} />
+                  </a>
+                </div>
                 <LanguageSwitcher className="self-start" />
                 <ButtonLink to="/book" size="lg">{t('common.bookSession')}</ButtonLink>
               </div>

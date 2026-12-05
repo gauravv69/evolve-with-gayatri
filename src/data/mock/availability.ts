@@ -10,7 +10,7 @@ export const mockAvailability: Availability = {
   lunchStart: '13:00',
   lunchEnd: '14:00',
   online: true,
-  offline: true,
+  offline: false,
   custom: [],
   blocked: [{ id: 'blk_1', date: format(addDays(new Date(), 9), 'yyyy-MM-dd'), reason: 'Personal leave' }],
 };

@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslation } from 'react-i18next';
-import { CheckCircle2, Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { CheckCircle2, Clock, Mail, MapPin, Phone, Instagram, Facebook, Youtube } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { TextArea, TextField } from '@/components/ui/Field';
 import { SITE } from '@/config/site';
@@ -50,6 +50,41 @@ export default function ContactPage() {
                 <li key={text} className="flex gap-3"><Icon size={20} className="mt-0.5 shrink-0 text-burgundy" aria-hidden /><span className="break-words">{text}</span></li>
               ))}
             </ul>
+            <div className="mt-6 border-t border-burgundy/10 pt-5">
+              <p className="text-sm font-medium text-ink">Connect on Social Media</p>
+              <div className="mt-3 flex gap-3">
+                <a
+                  href={SITE.social.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-xl border border-burgundy/15 bg-white/60 px-3.5 py-2 text-sm text-ink transition-colors hover:border-burgundy hover:text-burgundy"
+                  aria-label="Instagram"
+                >
+                  <Instagram size={18} className="text-burgundy" />
+                  <span>Instagram</span>
+                </a>
+                <a
+                  href={SITE.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-xl border border-burgundy/15 bg-white/60 px-3.5 py-2 text-sm text-ink transition-colors hover:border-burgundy hover:text-burgundy"
+                  aria-label="Facebook"
+                >
+                  <Facebook size={18} className="text-burgundy" />
+                  <span>Facebook</span>
+                </a>
+                <a
+                  href={SITE.social.youtube}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-xl border border-burgundy/15 bg-white/60 px-3.5 py-2 text-sm text-ink transition-colors hover:border-burgundy hover:text-burgundy"
+                  aria-label="YouTube"
+                >
+                  <Youtube size={18} className="text-burgundy" />
+                  <span>YouTube</span>
+                </a>
+              </div>
+            </div>
             <p className="mt-5 text-xs text-muted">{t('contact.placeholderNote')}</p>
           </div>
         </div>

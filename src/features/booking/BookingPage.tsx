@@ -5,6 +5,8 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Button } from '@/components/ui/Button';
 import { useServices } from '@/hooks/useData';
 import { bookingService } from '@/services/bookingService';
+import { SITE } from '@/config/site';
+import { formatDate, formatTime } from '@/lib/utils/format';
 import { Stepper } from './Stepper';
 import { ServiceStep } from './steps/ServiceStep';
 import { TypeStep } from './steps/TypeStep';
@@ -17,7 +19,7 @@ import { SuccessStep } from './steps/SuccessStep';
 import type { BookingDraft, StepIndex } from './types';
 import type { Booking } from '@/types';
 
-const empty: BookingDraft = { serviceId: null, sessionType: null, date: null, time: null, details: null };
+const empty: BookingDraft = { serviceId: null, sessionType: 'online', date: null, time: null, details: null };
 
 export default function BookingPage() {
   const { t } = useTranslation();
@@ -25,7 +27,7 @@ export default function BookingPage() {
   const services = useServices();
   const preselected = services.find((s) => s.id === params.get('service') && s.enabled)?.id ?? null;
 
-  const [draft, setDraft] = useState<BookingDraft>({ ...empty, serviceId: preselected });
+  const [draft, setDraft] = useState<BookingDraft>({ ...empty, serviceId: preselected, sessionType: 'online' });
   const [step, setStep] = useState<StepIndex>(preselected ? 1 : 0);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -45,6 +47,20 @@ export default function BookingPage() {
     setError(null);
     try {
       const created = await bookingService.create({ serviceId, sessionType, date, time, customerName: details.customerName, email: details.email, phone: `+91 ${details.phone}`, language: details.language, message: details.message || undefined });
+      const serviceTitle = services.find((s) => s.id === serviceId)?.title ?? serviceId;
+      const lines = [
+        `Hello Gayatri, I would like to request a coaching session:`,
+        `Reference: ${created.reference}`,
+        `Service: ${serviceTitle}`,
+        `Session Type: ${sessionType === 'online' ? 'Online' : 'Offline'}`,
+        `Date & Time: ${formatDate(date)}, ${formatTime(time)}`,
+        `Name: ${details.customerName}`,
+        `Phone: +91 ${details.phone}`,
+        `Email: ${details.email}`,
+        `Language: ${details.language.toUpperCase()}`,
+        ...(details.message ? [`Message: ${details.message}`] : []),
+      ];
+      window.open(`https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
       setBooking(created);
       go(7);
     } catch (e) {

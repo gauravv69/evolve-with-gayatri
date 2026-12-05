@@ -3,12 +3,17 @@ export const SITE = {
   brand: 'Gayatri',
   tagline: 'Relationship Coaching',
   contact: {
-    email: 'hello@example.com',
-    phone: '+91 00000 00000',
-    address: 'Kolhapur, Maharashtra (sample address)',
+    email: 'evolvewithgayatri@gmail.com',
+    phone: '+91 96651 66206',
+    whatsapp: '919665166206',
+    address: 'Kolhapur, Maharashtra, India',
     hours: 'Mon to Sat, 10:00 AM to 6:00 PM',
   },
-  social: { instagram: '#', facebook: '#', youtube: '#' },
+  social: {
+    instagram: 'https://www.instagram.com/evolvewithgayatri/',
+    facebook: 'https://www.facebook.com/evolvewithgayatri/',
+    youtube: 'https://www.youtube.com/@relationshipcoachgayatri',
+  },
   images: {
     hero: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1000&q=80',
     heroSmall: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80',

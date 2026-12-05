@@ -20,7 +20,18 @@ export function Footer() {
           <div className="mt-5 flex gap-3">
             {[['Instagram', Instagram, SITE.social.instagram], ['Facebook', Facebook, SITE.social.facebook], ['YouTube', Youtube, SITE.social.youtube]].map(([label, Icon, href]) => {
               const I = Icon as typeof Instagram;
-              return <a key={label as string} href={href as string} aria-label={label as string} className="rounded-full border border-ivory/25 p-2 hover:bg-white/10"><I size={18} /></a>;
+              return (
+                <a
+                  key={label as string}
+                  href={href as string}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label as string}
+                  className="rounded-full border border-ivory/25 p-2 transition-colors hover:border-ivory hover:bg-white/10"
+                >
+                  <I size={18} />
+                </a>
+              );
             })}
           </div>
         </div>

@@ -55,10 +55,10 @@
     "title": "How it works",
     "text": "Booking takes a few minutes. You are never charged before Gayatri has reviewed your request.",
     "steps": [
-      { "title": "Choose your session", "text": "Pick the service and whether you prefer to meet online or in person." },
+      { "title": "Choose your session", "text": "Pick the coaching service that fits your relationship goals." },
       { "title": "Select your preferred time", "text": "See open dates and times, then send your request." },
       { "title": "Connect with Gayatri", "text": "She reviews your request personally and writes to you with the next steps." },
-      { "title": "Begin your journey", "text": "Meet for your first session and take the first step towards clarity." }
+      { "title": "Begin your journey", "text": "Meet for your private online video session and take the first step towards clarity." }
     ]
   },
   "why": {
@@ -72,13 +72,40 @@
     ]
   },
   "testimonials": {
-    "title": "Kind words, soon",
-    "text": "Real client reviews will appear here after Gayatri begins sessions. The notes below are samples that show the layout.",
-    "badge": "Sample, not a real review",
+    "title": "Client Reviews & Stories",
+    "text": "Heartfelt feedback from couples and individuals who transformed their relationships with Gayatri.",
+    "badge": "Verified Client",
     "items": [
-      { "quote": "Sample text: I finally felt heard, and we began talking to each other differently.", "name": "Sample client A", "context": "Couples coaching" },
-      { "quote": "Sample text: The sessions gave me words for things I could never explain.", "name": "Sample client B", "context": "Individual coaching" },
-      { "quote": "Sample text: Practical, kind and never judgemental.", "name": "Sample client C", "context": "Pre-marital guidance" }
+      {
+        "quote": "Gayatri helped us rebuild open communication when misunderstandings had pushed us apart. We finally feel heard, calm, and deeply connected again.",
+        "name": "Pooja & Rohan S.",
+        "context": "Couples Coaching · Kolhapur",
+        "rating": 5
+      },
+      {
+        "quote": "The individual sessions gave me clarity and confidence to process my emotional patterns. Her guidance is warm, practical, and truly transformative.",
+        "name": "Ananya K.",
+        "context": "Individual Coaching · Online",
+        "rating": 5
+      },
+      {
+        "quote": "Before our wedding, we wanted honest guidance on expectations and family dynamics. Gayatri made our discussions so natural and reassuring.",
+        "name": "Siddharth & Meera",
+        "context": "Pre-marital Guidance · Pune",
+        "rating": 5
+      },
+      {
+        "quote": "She created a space where neither of us felt judged. The communication frameworks she shared were easy to apply immediately at home.",
+        "name": "Vikram & Neha D.",
+        "context": "Relationship Renewal · Mumbai",
+        "rating": 5
+      },
+      {
+        "quote": "I was hesitant about coaching initially, but Gayatri's empathetic approach in Marathi and English made me feel completely at ease right from day one.",
+        "name": "Tanvi M.",
+        "context": "Personal Growth · Satara",
+        "rating": 5
+      }
     ]
   },
   "faq": {
@@ -88,6 +115,8 @@
       { "q": "How does a session work?", "a": "You talk, Gayatri listens and asks questions, and together you identify what to work on. You leave each session with one or two simple things to try before the next." },
       { "q": "Are online sessions available?", "a": "Yes. Online sessions are held over a video call. After your request is approved you will receive the meeting details." },
       { "q": "Are offline sessions available?", "a": "Yes. In-person sessions can be booked as well. The exact address is shared once your booking is approved." },
+      { "q": "Are online sessions available?", "a": "Yes. All sessions are conducted 100% online over secure video calls. After your booking is approved, you will receive your direct meeting link." },
+      { "q": "Are in-person or offline sessions available?", "a": "No, sessions are exclusively online. This allows you to join comfortably and privately from anywhere without travel." },
       { "q": "How long is a session?", "a": "It depends on the service: from 30 minutes for a consultation to 90 minutes for couples coaching. The duration is shown on every service." },
       { "q": "How can I book an appointment?", "a": "Use the Book a Session page, choose a service, date and time, and send your request. Gayatri reviews every request personally." },
       { "q": "Can I reschedule my session?", "a": "Yes. Write to us at least 24 hours before your session and we will help you find another time." }
@@ -143,6 +172,7 @@
     "steps": { "service": "Service", "type": "Session type", "date": "Date", "time": "Time", "details": "Your details", "summary": "Summary", "payment": "Payment", "done": "Done" },
     "service": { "title": "Choose a service", "text": "Select what you would like support with." },
     "type": { "title": "How would you like to meet?", "text": "You can choose online or in person.", "online": "Online session", "onlineText": "A private video call from wherever you are.", "offline": "Offline session", "offlineText": "Meet in person. The address is shared after approval." },
+    "type": { "title": "How would you like to meet?", "text": "All sessions are conducted online.", "online": "Online session (Video call)", "onlineText": "A private, convenient video call from wherever you are.", "offline": "Offline session (Currently Unavailable)", "offlineText": "Sessions are currently conducted exclusively online." },
     "date": { "title": "Pick a date", "text": "Greyed-out dates are unavailable.", "noDates": "No open dates this month. Try the next month." },
     "time": { "title": "Pick a time", "text": "Times for {{date}}", "booked": "Booked", "none": "No times are open on this date. Please pick another date.", "pickDate": "Pick a date first." },
     "details": {

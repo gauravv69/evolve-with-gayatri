@@ -1,8 +1,9 @@
 import { useTranslation } from 'react-i18next';
-import { CheckCircle2 } from 'lucide-react';
+import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { ButtonLink, Button } from '@/components/ui/Button';
 import { useServices } from '@/hooks/useData';
 import { useServiceText } from '@/hooks/useServiceText';
+import { SITE } from '@/config/site';
 import { formatDate, formatTime } from '@/lib/utils/format';
 import type { Booking } from '@/types';
 
@@ -16,6 +17,19 @@ export function SuccessStep({ booking, onReset }: { booking: Booking; onReset: (
     [t('booking.summary.type'), t(`common.${booking.sessionType}`)],
     [t('booking.success.status'), t('booking.success.awaiting')],
   ];
+  const whatsappLines = [
+    `Hello Gayatri, I would like to request a coaching session:`,
+    `Reference: ${booking.reference}`,
+    `Service: ${service ? text(service).title : booking.serviceId}`,
+    `Session Type: ${booking.sessionType === 'online' ? 'Online' : 'Offline'}`,
+    `Date & Time: ${formatDate(booking.date)}, ${formatTime(booking.time)}`,
+    `Name: ${booking.customerName}`,
+    `Phone: ${booking.phone}`,
+    `Email: ${booking.email}`,
+    `Language: ${booking.language.toUpperCase()}`,
+    ...(booking.message ? [`Message: ${booking.message}`] : []),
+  ];
+  const whatsappUrl = `https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(whatsappLines.join('\n'))}`;
   return (
     <div className="mx-auto max-w-xl text-center">
       <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-700"><CheckCircle2 size={32} aria-hidden /></span>
@@ -37,6 +51,15 @@ export function SuccessStep({ booking, onReset }: { booking: Booking; onReset: (
       </div>
       <p className="mt-4 text-xs text-muted">{t('booking.success.demo')}</p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <a
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 px-6 py-3 text-sm font-medium text-white shadow-soft transition hover:bg-emerald-700"
+        >
+          <MessageCircle size={18} aria-hidden />
+          Send Booking on WhatsApp
+        </a>
         <Button variant="secondary" onClick={onReset}>{t('booking.success.again')}</Button>
         <ButtonLink to="/">{t('booking.success.home')}</ButtonLink>
       </div>
