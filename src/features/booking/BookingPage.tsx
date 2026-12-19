@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { useServices } from '@/hooks/useData';
 import { bookingService } from '@/services/bookingService';
 import { SITE } from '@/config/site';
-import { formatDate, formatTime } from '@/lib/utils/format';
+import { formatDate, formatINR, formatTime } from '@/lib/utils/format';
 import { Stepper } from './Stepper';
 import { ServiceStep } from './steps/ServiceStep';
 import { TypeStep } from './steps/TypeStep';
@@ -48,17 +48,23 @@ export default function BookingPage() {
     try {
       const created = await bookingService.create({ serviceId, sessionType, date, time, customerName: details.customerName, email: details.email, phone: `+91 ${details.phone}`, language: details.language, message: details.message || undefined });
       const serviceTitle = services.find((s) => s.id === serviceId)?.title ?? serviceId;
+      const upiUrl = `upi://pay?pa=${encodeURIComponent(SITE.contact.upiId)}&pn=${encodeURIComponent(SITE.contact.upiName)}&am=${encodeURIComponent(String(created.amount))}&cu=INR&tn=${encodeURIComponent(`Booking ${created.reference}`)}`;
       const lines = [
         `Hello Gayatri, I would like to request a coaching session:`,
         `Reference: ${created.reference}`,
         `Service: ${serviceTitle}`,
         `Session Type: ${sessionType === 'online' ? 'Online' : 'Offline'}`,
         `Date & Time: ${formatDate(date)}, ${formatTime(time)}`,
+        `Amount: ${formatINR(created.amount)}`,
         `Name: ${details.customerName}`,
         `Phone: +91 ${details.phone}`,
         `Email: ${details.email}`,
         `Language: ${details.language.toUpperCase()}`,
         ...(details.message ? [`Message: ${details.message}`] : []),
+        ``,
+        `Payment Details:`,
+        `UPI ID: ${SITE.contact.upiId}`,
+        `Pay via UPI: ${upiUrl}`,
       ];
       window.open(`https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
       setBooking(created);
