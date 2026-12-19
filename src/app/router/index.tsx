@@ -9,6 +9,7 @@ const About = lazy(() => import('@/features/about/AboutPage'));
 const Legal = lazy(() => import('@/features/about/LegalPage'));
 const Services = lazy(() => import('@/features/services/ServicesPage'));
 const Booking = lazy(() => import('@/features/booking/BookingPage'));
+const Pay = lazy(() => import('@/features/booking/PayPage'));
 const Contact = lazy(() => import('@/features/contact/ContactPage'));
 const Faq = lazy(() => import('@/features/faq/FaqPage'));
 const AdminLogin = lazy(() => import('@/features/admin/LoginPage'));
@@ -24,6 +25,7 @@ const WebsiteSettings = lazy(() => import('@/features/admin/settings/SettingsPag
 
 const router = createBrowserRouter([
   { path: '/language', element: <Language /> },
+  { path: '/pay', element: <Pay /> },
   {
     element: <PublicLayout />,
     children: [
