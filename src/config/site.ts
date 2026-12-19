@@ -6,6 +6,8 @@ export const SITE = {
     email: 'evolvewithgayatri@gmail.com',
     phone: '+91 96651 66206',
     whatsapp: '919665166206',
+    upiId: 'gayatricpatil@okicici',
+    upiName: 'Gayatri Relationship Coaching',
     address: 'Kolhapur, Maharashtra, India',
     hours: 'Mon to Sat, 10:00 AM to 6:00 PM',
   },
