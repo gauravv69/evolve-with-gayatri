@@ -50,21 +50,29 @@ export default function BookingPage() {
       const serviceTitle = services.find((s) => s.id === serviceId)?.title ?? serviceId;
       const upiUrl = `upi://pay?pa=${encodeURIComponent(SITE.contact.upiId)}&pn=${encodeURIComponent(SITE.contact.upiName)}&am=${encodeURIComponent(String(created.amount))}&cu=INR&tn=${encodeURIComponent(`Booking ${created.reference}`)}`;
       const lines = [
+        `*New Session Booking Request*`,
         `Hello Gayatri, I would like to request a coaching session:`,
+        ``,
         `Reference: ${created.reference}`,
         `Service: ${serviceTitle}`,
         `Session Type: ${sessionType === 'online' ? 'Online' : 'Offline'}`,
         `Date & Time: ${formatDate(date)}, ${formatTime(time)}`,
-        `Amount: ${formatINR(created.amount)}`,
+        `Amount: *${formatINR(created.amount)}*`,
         `Name: ${details.customerName}`,
         `Phone: +91 ${details.phone}`,
         `Email: ${details.email}`,
         `Language: ${details.language.toUpperCase()}`,
         ...(details.message ? [`Message: ${details.message}`] : []),
         ``,
-        `Payment Details:`,
-        `UPI ID: ${SITE.contact.upiId}`,
-        `Pay via UPI: ${upiUrl}`,
+        `━━━━━━━━━━━━━━━━━━━━`,
+        `*💳 PAYMENT DETAILS*`,
+        `*Amount to Pay:* ${formatINR(created.amount)}`,
+        `*UPI ID:* ${SITE.contact.upiId}`,
+        ``,
+        `*👉 Tap here to pay via UPI:*`,
+        `${upiUrl}`,
+        `━━━━━━━━━━━━━━━━━━━━`,
+        `_Please share the payment screenshot here after completing the payment._`,
       ];
       window.open(`https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
       setBooking(created);

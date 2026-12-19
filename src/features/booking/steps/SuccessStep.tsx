@@ -19,21 +19,29 @@ export function SuccessStep({ booking, onReset }: { booking: Booking; onReset: (
   ];
   const upiUrl = `upi://pay?pa=${encodeURIComponent(SITE.contact.upiId)}&pn=${encodeURIComponent(SITE.contact.upiName)}&am=${encodeURIComponent(String(booking.amount))}&cu=INR&tn=${encodeURIComponent(`Booking ${booking.reference}`)}`;
   const whatsappLines = [
+    `*New Session Booking Request*`,
     `Hello Gayatri, I would like to request a coaching session:`,
+    ``,
     `Reference: ${booking.reference}`,
     `Service: ${service ? text(service).title : booking.serviceId}`,
     `Session Type: ${booking.sessionType === 'online' ? 'Online' : 'Offline'}`,
     `Date & Time: ${formatDate(booking.date)}, ${formatTime(booking.time)}`,
-    `Amount: ${formatINR(booking.amount)}`,
+    `Amount: *${formatINR(booking.amount)}*`,
     `Name: ${booking.customerName}`,
     `Phone: ${booking.phone}`,
     `Email: ${booking.email}`,
     `Language: ${booking.language.toUpperCase()}`,
     ...(booking.message ? [`Message: ${booking.message}`] : []),
     ``,
-    `Payment Details:`,
-    `UPI ID: ${SITE.contact.upiId}`,
-    `Pay via UPI: ${upiUrl}`,
+    `━━━━━━━━━━━━━━━━━━━━`,
+    `*💳 PAYMENT DETAILS*`,
+    `*Amount to Pay:* ${formatINR(booking.amount)}`,
+    `*UPI ID:* ${SITE.contact.upiId}`,
+    ``,
+    `*👉 Tap here to pay via UPI:*`,
+    `${upiUrl}`,
+    `━━━━━━━━━━━━━━━━━━━━`,
+    `_Please share the payment screenshot here after completing the payment._`,
   ];
   const whatsappUrl = `https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(whatsappLines.join('\n'))}`;
   return (
