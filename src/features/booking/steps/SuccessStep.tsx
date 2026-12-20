@@ -18,7 +18,6 @@ export function SuccessStep({ booking, onReset }: { booking: Booking; onReset: (
     [t('booking.success.status'), t('booking.success.awaiting')],
   ];
   const serviceTitle = service ? text(service).title : booking.serviceId;
-  const upiUrl = `upi://pay?pa=${encodeURIComponent(SITE.contact.upiId)}&pn=${encodeURIComponent(SITE.contact.upiName)}&am=${encodeURIComponent(String(booking.amount))}&cu=INR&tn=${encodeURIComponent(`Booking ${booking.reference}`)}`;
   const whatsappLines = [
     `*New Session Booking Request*`,
     `Hello Gayatri, I would like to request a coaching session:`,
@@ -38,9 +37,6 @@ export function SuccessStep({ booking, onReset }: { booking: Booking; onReset: (
     `*💳 PAYMENT DETAILS*`,
     `*Amount to Pay:* ${formatINR(booking.amount)}`,
     `*UPI ID:* ${SITE.contact.upiId}`,
-    ``,
-    `*👉 Tap here to pay via UPI:*`,
-    `${upiUrl}`,
     `━━━━━━━━━━━━━━━━━━━━`,
     `_Please share the payment screenshot here after completing the payment._`,
   ];

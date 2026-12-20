@@ -48,7 +48,6 @@ export default function BookingPage() {
     try {
       const created = await bookingService.create({ serviceId, sessionType, date, time, customerName: details.customerName, email: details.email, phone: `+91 ${details.phone}`, language: details.language, message: details.message || undefined });
       const serviceTitle = services.find((s) => s.id === serviceId)?.title ?? serviceId;
-      const upiUrl = `upi://pay?pa=${encodeURIComponent(SITE.contact.upiId)}&pn=${encodeURIComponent(SITE.contact.upiName)}&am=${encodeURIComponent(String(created.amount))}&cu=INR&tn=${encodeURIComponent(`Booking ${created.reference}`)}`;
       const lines = [
         `*New Session Booking Request*`,
         `Hello Gayatri, I would like to request a coaching session:`,
@@ -68,9 +67,6 @@ export default function BookingPage() {
         `*💳 PAYMENT DETAILS*`,
         `*Amount to Pay:* ${formatINR(created.amount)}`,
         `*UPI ID:* ${SITE.contact.upiId}`,
-        ``,
-        `*👉 Tap here to pay via UPI:*`,
-        `${upiUrl}`,
         `━━━━━━━━━━━━━━━━━━━━`,
         `_Please share the payment screenshot here after completing the payment._`,
       ];
